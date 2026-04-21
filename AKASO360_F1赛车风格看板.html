@@ -1,4 +1,19 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><title>AKASO 360 · GRAND PRIX ANALYSIS</title>
+<!DOCTYPE html><html lang="zh-CN"><head>
+  <script>
+        // 设置你的密码（改成你想要的密码）
+        var password = "123456";
+
+        // 获取用户输入
+        var userInput = prompt('此页面受密码保护，请输入访问密码：');
+
+        // 验证密码
+        if (userInput !== password) {
+            // 如果密码错误，清空页面内容并显示拒绝信息
+            document.body.innerHTML = '<h1 style="text-align:center; margin-top:100px;">🔒 访问被拒绝</h1>';
+            // 阻止后续代码执行
+            throw new Error("密码错误");
+        }
+    </script><meta charset="UTF-8"><title>AKASO 360 · GRAND PRIX ANALYSIS</title>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{--rb-navy:#0A0E27;--rb-blue:#15235C;--rb-blue-2:#1A2A6E;--rb-red:#D80812;--rb-gold:#FFC906;--rb-orange:#FF6B00;--rb-card:#131B42;--rb-border:#2A3670;--text:#E2E8F0;--muted:#94A3B8}
